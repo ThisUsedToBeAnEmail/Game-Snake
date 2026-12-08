@@ -1,0 +1,25 @@
+# ---- version control and editors ----
+^\.git/
+^\.gitignore$
+\.swp$
+~$
+^\.DS_Store$
+/\.DS_Store$
+
+# ---- the build tree ----
+^blib/
+^pm_to_blib$
+^Makefile$
+^Makefile\.old$
+^MYMETA\.
+^MANIFEST\.bak$
+^MANIFEST\.SKIP$
+
+# ---- the dist tarball and its unpacked copy ----
+^Game-Snake-[0-9._]+/
+^Game-Snake-[0-9._]+\.tar\.gz$
+
+# ---- scratch that is not part of the dist ----
+^ignore\.txt$
+^nytprof
+^cover_db/
